@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./src/assets/banner.svg" alt="Redux Counter App Banner" width="100%" />
+  <img src="../src/assets/banner.svg" alt="Redux Counter App Banner" width="100%" />
 
   <br />
   <br />
