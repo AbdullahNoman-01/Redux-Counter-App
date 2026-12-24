@@ -1,0 +1,97 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Redux Counter App</title>
+  <desc id="desc">A modern counter application built with React, Redux Toolkit, Tailwind CSS, and Vite.</desc>
+
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 70) rotate(35) scale(360 220)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(970 190) rotate(-20) scale(320 240)">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" fill-opacity="0.09"/>
+    </pattern>
+
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+
+    <filter id="cardShadow" x="720" y="34" width="420" height="276" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#020617" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="340" rx="20" fill="url(#bgGrad)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#dotGrid)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#glowLeft)"/>
+  <rect width="1200" height="340" rx="20" fill="url(#glowRight)"/>
+
+  <!-- Subtle decorative rings -->
+  <circle cx="1110" cy="52" r="88" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.5"/>
+  <circle cx="1110" cy="52" r="56" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.5"/>
+  <circle cx="84" cy="306" r="76" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1.5"/>
+
+  <!-- Top accent stripe -->
+  <rect x="68" y="64" width="72" height="5" rx="2.5" fill="url(#accentBar)"/>
+
+  <!-- Eyebrow label -->
+  <text x="152" y="71" fill="#BAE6FD" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.2">REACT + REDUX TOOLKIT</text>
+
+  <!-- Main Heading -->
+  <text x="68" y="142" fill="#FFFFFF" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1">Redux Counter App</text>
+
+  <!-- Subtitle -->
+  <text x="68" y="182" fill="#CBD5E1" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Clean global state management with Redux Toolkit,</text>
+  <text x="68" y="210" fill="#CBD5E1" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">React Hooks, Tailwind CSS v4, and Vite.</text>
+
+  <!-- Tech chips -->
+  <g transform="translate(68, 244)">
+    <rect x="0" y="0" width="96" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.12" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="48" y="22" text-anchor="middle" fill="#F8FAFC" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">React 19</text>
+
+    <rect x="108" y="0" width="132" height="34" rx="17" fill="#7C3AED" fill-opacity="0.32" stroke="#C4B5FD" stroke-opacity="0.45"/>
+    <text x="174" y="22" text-anchor="middle" fill="#F5F3FF" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Redux Toolkit</text>
+
+    <rect x="252" y="0" width="142" height="34" rx="17" fill="#0EA5E9" fill-opacity="0.26" stroke="#7DD3FC" stroke-opacity="0.45"/>
+    <text x="323" y="22" text-anchor="middle" fill="#F0F9FF" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Tailwind CSS v4</text>
+
+    <rect x="406" y="0" width="84" height="34" rx="17" fill="#F59E0B" fill-opacity="0.24" stroke="#FCD34D" stroke-opacity="0.45"/>
+    <text x="448" y="22" text-anchor="middle" fill="#FFFBEB" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Vite 8</text>
+  </g>
+
+  <!-- UI Mockup Card on the Right -->
+  <g filter="url(#cardShadow)">
+    <rect x="760" y="54" width="340" height="232" rx="18" fill="#FFFFFF"/>
+    <rect x="760" y="54" width="340" height="232" rx="18" stroke="#E2E8F0" stroke-width="1"/>
+
+    <!-- Card title -->
+    <text x="930" y="102" text-anchor="middle" fill="#2563EB" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800">Redux Counter App</text>
+
+    <!-- Counter value -->
+    <text x="930" y="170" text-anchor="middle" fill="#0F172A" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800">0</text>
+
+    <!-- Action buttons matching App.jsx -->
+    <rect x="814" y="204" width="64" height="42" rx="9" fill="#3B82F6"/>
+    <text x="846" y="232" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="700">+</text>
+
+    <rect x="890" y="204" width="64" height="42" rx="9" fill="#EF4444"/>
+    <text x="922" y="231" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="26" font-weight="700">−</text>
+
+    <rect x="966" y="204" width="80" height="42" rx="9" fill="#6B7280"/>
+    <text x="1006" y="231" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">Reset</text>
+  </g>
+</svg>
